@@ -5,7 +5,11 @@
 		"title": {
 			"en": "Alpine Sunset Horizon",
 			"zh": "日落的地平线 阿尔卑斯",
-			"fr": "Horizon des Alpes au coucher du soleil"
+			"fr": "Horizon des Alpes au coucher du soleil",
+			"de": "Alpenhorizont bei Sonnenuntergang",
+			"it": "Orizzonte alpino al tramonto",
+			"es": "Horizonte alpino al atardecer",
+			"tr": "Gün Batımında Alp Ufku"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/B382AE43-4CE3-401E-AA72-35F5E959E98B.heif",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/1.zip",
@@ -17,7 +21,11 @@
 		"title": {
 			"en": "Majestic Sunrise",
 			"zh": "壮丽 日出",
-			"fr": "Lever de soleil majestueux"
+			"fr": "Lever de soleil majestueux",
+			"de": "Majestätischer Sonnenaufgang",
+			"it": "Alba maestosa",
+			"es": "Amanecer majestuoso",
+			"tr": "Görkemli Gün Doğumu"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/1001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/1001.zip",
@@ -29,7 +37,11 @@
 		"title": {
 			"en": "Crystal Clear Seawater",
 			"zh": "澄澈海水",
-			"fr": "Eaux de mer cristallines"
+			"fr": "Eaux de mer cristallines",
+			"de": "Kristallklares Meerwasser",
+			"it": "Acqua marina cristallina",
+			"es": "Agua de mar cristalina",
+			"tr": "Kristal Berraklığında Deniz Suyu"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/A8370717-32E2-4FBA-A5CE-F37064698311.heif",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/2.zip",
@@ -41,7 +53,11 @@
 		"title": {
 			"en": "Starry Pines",
 			"zh": "林溪晨光",
-			"fr": "Rivière d'aurore"
+			"fr": "Rivière d'aurore",
+			"de": "Kiefern unter dem Sternenhimmel",
+			"it": "Pini sotto le stelle",
+			"es": "Pinos bajo las estrellas",
+			"tr": "Yıldızların Altındaki Çamlar"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/74fd58a55fc8404396f458194ad19b46.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/27.zip",
@@ -53,7 +69,11 @@
 		"title": {
 			"en": "Purple Wave Digital Art",
 			"zh": "紫色 波浪 数字 艺术",
-			"fr": "Vague pourpre – Art digital"
+			"fr": "Vague pourpre – Art digital",
+			"de": "Lila Welle – digitale Kunst",
+			"it": "Onda viola – arte digitale",
+			"es": "Onda púrpura – arte digital",
+			"tr": "Mor Dalga – Dijital Sanat"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/27011.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/27011.zip",
@@ -65,7 +85,11 @@
 		"title": {
 			"en": "Glowing Blue and Purple Jellyfish",
 			"zh": "流光水母 蓝紫幻境",
-			"fr": "Méduses lumineuses bleues et violettes"
+			"fr": "Méduses lumineuses bleues et violettes",
+			"de": "Leuchtende blaue und violette Quallen",
+			"it": "Meduse luminose blu e viola",
+			"es": "Medusas luminosas azules y violetas",
+			"tr": "Işıldayan Mavi ve Mor Denizanaları"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/2001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/2001.zip",
@@ -77,7 +101,11 @@
 		"title": {
 			"en": "Colorful Abstract Glow",
 			"zh": "缤纷抽象 流光",
-			"fr": "Lueur abstraite multicolore"
+			"fr": "Lueur abstraite multicolore",
+			"de": "Farbenfrohes abstraktes Leuchten",
+			"it": "Bagliore astratto multicolore",
+			"es": "Resplandor abstracto multicolor",
+			"tr": "Renkli Soyut Parıltı"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/27012.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/27012.zip",
@@ -89,7 +117,11 @@
 		"title": {
 			"en": "Ringed Dawn",
 			"zh": "环星晨曦",
-			"fr": "Aube Anneauée"
+			"fr": "Aube Anneauée",
+			"de": "Morgendämmerung mit Ringen",
+			"it": "Alba con anelli",
+			"es": "Amanecer con anillos",
+			"tr": "Halkalı Şafak"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/23b172d60a734238bd7bd048070f0cdd.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/27001.zip",
@@ -101,7 +133,11 @@
 		"title": {
 			"en": "Red Pavilion Above the Clouds",
 			"zh": "丹枫映雪 云巅红阁",
-			"fr": "Pavillon Rouge des Cimes"
+			"fr": "Pavillon Rouge des Cimes",
+			"de": "Roter Pavillon über den Wolken",
+			"it": "Padiglione rosso sopra le nuvole",
+			"es": "Pabellón rojo sobre las nubes",
+			"tr": "Bulutların Üzerindeki Kırmızı Köşk"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/27002.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/27002.zip",
@@ -113,7 +149,11 @@
 		"title": {
 			"en": "Ancient Pagoda Amid Clouds",
 			"zh": "夕阳映稻 云端古塔",
-			"fr": "Ancienne pagode au milieu des nuages"
+			"fr": "Ancienne pagode au milieu des nuages",
+			"de": "Alte Pagode inmitten der Wolken",
+			"it": "Antica pagoda tra le nuvole",
+			"es": "Pagoda antigua entre las nubes",
+			"tr": "Bulutların Arasındaki Kadim Pagoda"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/27003.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/27003.zip",
@@ -125,7 +165,11 @@
 		"title": {
 			"en": "Mist-Enshrouded Red Pavilion",
 			"zh": "丹枫映桥 雾锁红阁",
-			"fr": "Pavillon rouge enveloppé de brume"
+			"fr": "Pavillon rouge enveloppé de brume",
+			"de": "Nebelverhüllter roter Pavillon",
+			"it": "Padiglione rosso avvolto nella nebbia",
+			"es": "Pabellón rojo envuelto en niebla",
+			"tr": "Sisle Örtülü Kırmızı Köşk"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/27004.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/27004.zip",
@@ -137,7 +181,11 @@
 		"title": {
 			"en": "Rosy Clouds Filling the Sky",
 			"zh": "崖边飞阁 霞满长空",
-			"fr": "Nuages roses emplissant le ciel"
+			"fr": "Nuages roses emplissant le ciel",
+			"de": "Rosige Wolken am ganzen Himmel",
+			"it": "Nuvole rosate riempiono il cielo",
+			"es": "Nubes rosadas llenan el cielo",
+			"tr": "Gökyüzünü Kaplayan Pembe Bulutlar"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/27005.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/27005.zip",
@@ -149,7 +197,11 @@
 		"title": {
 			"en": "Pagoda on the Mountain Peak",
 			"zh": "云海日出 峰顶宝塔",
-			"fr": "Pagode sur le sommet de la montagne"
+			"fr": "Pagode sur le sommet de la montagne",
+			"de": "Pagode auf dem Berggipfel",
+			"it": "Pagoda sulla cima della montagna",
+			"es": "Pagoda en la cima de la montaña",
+			"tr": "Dağın Zirvesindeki Pagoda"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/27006.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/27006.zip",
@@ -161,7 +213,11 @@
 		"title": {
 			"en": "Lanterns in an Endless Castle",
 			"zh": "无尽楼阁 灯火幽深",
-			"fr": "Lanternes dans un château sans fin"
+			"fr": "Lanternes dans un château sans fin",
+			"de": "Laternen in einer endlosen Burg",
+			"it": "Lanterne in un castello infinito",
+			"es": "Faroles en un castillo infinito",
+			"tr": "Sonsuz Bir Kaledeki Fenerler"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/27007.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/27007.zip",
@@ -173,7 +229,11 @@
 		"title": {
 			"en": "Animated Village Scene",
 			"zh": "动画乡村场景",
-			"fr": "Scène de village animée"
+			"fr": "Scène de village animée",
+			"de": "Animierte Dorfszene",
+			"it": "Scena di villaggio animata",
+			"es": "Escena animada de un pueblo",
+			"tr": "Animasyonlu Köy Manzarası"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/lXLs3LP0nXDmA41EhIao7.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/25.zip",
@@ -185,7 +245,11 @@
 		"title": {
 			"en": "Coastal Village Serenity",
 			"zh": "海滨村落 宁静时光",
-			"fr": "Sérénité d’un village côtier"
+			"fr": "Sérénité d’un village côtier",
+			"de": "Ruhe im Küstendorf",
+			"it": "Serenità di un villaggio costiero",
+			"es": "Serenidad de un pueblo costero",
+			"tr": "Sahil Köyünün Huzuru"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/25001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/25001.zip",
@@ -197,7 +261,11 @@
 		"title": {
 			"en": "Lazy Days on Green Hills",
 			"zh": "白云青丘 悠闲时光",
-			"fr": "Douces journées sur les collines verdoyantes"
+			"fr": "Douces journées sur les collines verdoyantes",
+			"de": "Gemütliche Tage auf grünen Hügeln",
+			"it": "Giornate pigre sulle colline verdi",
+			"es": "Días de calma en colinas verdes",
+			"tr": "Yeşil Tepelerde Tembel Günler"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/25002.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/25002.zip",
@@ -209,7 +277,11 @@
 		"title": {
 			"en": "Moonlit Forest Fairytale Night",
 			"zh": "月下林间 童话夜色",
-			"fr": "Nuit féerique dans la forêt au clair de lune"
+			"fr": "Nuit féerique dans la forêt au clair de lune",
+			"de": "Märchennacht im mondbeschienenen Wald",
+			"it": "Notte fiabesca nella foresta al chiaro di luna",
+			"es": "Noche de cuento en el bosque a la luz de la luna",
+			"tr": "Ay Işığındaki Ormanda Masalsı Gece"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/25003.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/25003.zip",
@@ -221,7 +293,11 @@
 		"title": {
 			"en": "Sunlit Sakura Street",
 			"zh": "樱花街角 午后晴光",
-			"fr": "Rue des cerisiers ensoleillée"
+			"fr": "Rue des cerisiers ensoleillée",
+			"de": "Sonnenbeschienene Kirschblütenstraße",
+			"it": "Strada dei ciliegi in fiore al sole",
+			"es": "Calle de cerezos en flor al sol",
+			"tr": "Güneş Işığında Kiraz Çiçekli Sokak"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/25004.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/25004.zip",
@@ -233,7 +309,11 @@
 		"title": {
 			"en": "Petals Along the Old Street",
 			"zh": "古街落樱",
-			"fr": "Pétales dans la vieille rue"
+			"fr": "Pétales dans la vieille rue",
+			"de": "Blütenblätter entlang der alten Straße",
+			"it": "Petali lungo la vecchia strada",
+			"es": "Pétalos a lo largo de la vieja calle",
+			"tr": "Eski Sokak Boyunca Çiçek Yaprakları"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/25005.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/25005.zip",
@@ -245,7 +325,11 @@
 		"title": {
 			"en": "Cartoon Bedroom",
 			"zh": "卡通卧室",
-			"fr": "Chambre cartoon"
+			"fr": "Chambre cartoon",
+			"de": "Cartoon-Schlafzimmer",
+			"it": "Camera da letto in stile cartone animato",
+			"es": "Dormitorio de dibujos animados",
+			"tr": "Çizgi Film Tarzında Yatak Odası"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/61BA4713-D99C-43E6-BF2A-9C317A5BF0E2.heif",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/3.zip",
@@ -257,7 +341,11 @@
 		"title": {
 			"en": "Tahiti Island Coast",
 			"zh": "塔希提岛海岸",
-			"fr": "Côte de Tahiti"
+			"fr": "Côte de Tahiti",
+			"de": "Küste der Insel Tahiti",
+			"it": "Costa dell’isola di Tahiti",
+			"es": "Costa de la isla de Tahití",
+			"tr": "Tahiti Adası Kıyısı"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/59AD5C49-A95A-4830-AE9A-44043C6BF4F1.heif",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/4.zip",
@@ -269,7 +357,11 @@
 		"title": {
 			"en": "Coastal View",
 			"zh": "海岸 风光",
-			"fr": "Vue côtière"
+			"fr": "Vue côtière",
+			"de": "Küstenblick",
+			"it": "Vista sulla costa",
+			"es": "Vista de la costa",
+			"tr": "Kıyı Manzarası"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/4001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/4001.zip",
@@ -281,7 +373,11 @@
 		"title": {
 			"en": "Scenic Coastal View",
 			"zh": "旖旎 海岸风光",
-			"fr": "Vue pittoresque sur la côte"
+			"fr": "Vue pittoresque sur la côte",
+			"de": "Malerischer Küstenblick",
+			"it": "Suggestiva vista sulla costa",
+			"es": "Vista pintoresca de la costa",
+			"tr": "Pitoresk Kıyı Manzarası"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/4003.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/4003.zip",
@@ -293,7 +389,11 @@
 		"title": {
 			"en": "Coastal Dawn Gentle Waves",
 			"zh": "晨光海岸 碧海轻波",
-			"fr": "Aube côtière et douces vagues"
+			"fr": "Aube côtière et douces vagues",
+			"de": "Morgendämmerung an der Küste und sanfte Wellen",
+			"it": "Alba sulla costa e onde dolci",
+			"es": "Amanecer en la costa y olas suaves",
+			"tr": "Kıyıda Şafak ve Hafif Dalgalar"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/4004.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/4004.zip",
@@ -305,7 +405,11 @@
 		"title": {
 			"en": "Glowing Neon Waterfall",
 			"zh": "流光霓虹 瀑布",
-			"fr": "Cascade lumineuse au néon"
+			"fr": "Cascade lumineuse au néon",
+			"de": "Leuchtender Neonwasserfall",
+			"it": "Cascata luminosa al neon",
+			"es": "Cascada luminosa de neón",
+			"tr": "Işıldayan Neon Şelale"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/4002.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/4002.zip",
@@ -317,7 +421,11 @@
 		"title": {
 			"en": "Blue Sky  White Clouds",
 			"zh": "蓝天 白云",
-			"fr": "Ciel bleu et nuages blancs"
+			"fr": "Ciel bleu et nuages blancs",
+			"de": "Blauer Himmel und weiße Wolken",
+			"it": "Cielo azzurro e nuvole bianche",
+			"es": "Cielo azul y nubes blancas",
+			"tr": "Mavi Gökyüzü ve Beyaz Bulutlar"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/10F89ABC-31B8-436B-90FE-C825B1A70CF7.heif",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/5.zip",
@@ -329,7 +437,11 @@
 		"title": {
 			"en": "Summer Swimming Pool",
 			"zh": "夏日泳池",
-			"fr": "Piscine d'été"
+			"fr": "Piscine d'été",
+			"de": "Sommerlicher Swimmingpool",
+			"it": "Piscina estiva",
+			"es": "Piscina de verano",
+			"tr": "Yaz Havuzu"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/94554331-0C26-4837-ABF0-8A4FD8748639.heif",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/7.zip",
@@ -341,7 +453,11 @@
 		"title": {
 			"en": "The Red Sentinel",
 			"zh": "星海 守望者",
-			"fr": "Le Gardien Solitaire"
+			"fr": "Le Gardien Solitaire",
+			"de": "Der rote Wächter",
+			"it": "La sentinella rossa",
+			"es": "El centinela rojo",
+			"tr": "Kırmızı Nöbetçi"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/74fd58a55fc8404396f458194ad129001.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/29001.zip",
@@ -353,7 +469,11 @@
 		"title": {
 			"en": "Neon Serenity",
 			"zh": "紫夜静好",
-			"fr": "Rêverie Nocturne"
+			"fr": "Rêverie Nocturne",
+			"de": "Ruhe im Neonlicht",
+			"it": "Serenità al neon",
+			"es": "Serenidad de neón",
+			"tr": "Neon Huzuru"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/74fd58a55fc8404396f458194ad129002.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/29002.zip",
@@ -365,7 +485,11 @@
 		"title": {
 			"en": "Cyberpunk Metropolis Future City",
 			"zh": "赛博都市 未来城",
-			"fr": "Métropole cyberpunk du futur"
+			"fr": "Métropole cyberpunk du futur",
+			"de": "Cyberpunk-Metropole der Zukunft",
+			"it": "Metropoli cyberpunk del futuro",
+			"es": "Metrópolis cyberpunk del futuro",
+			"tr": "Geleceğin Siberpunk Metropolü"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/Fh13aDT1kghfYLmhm4xEU.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/29.zip",
@@ -377,7 +501,11 @@
 		"title": {
 			"en": "Neon City Skyline",
 			"zh": "霓虹城市 天际线",
-			"fr": "Horizon urbain au néon"
+			"fr": "Horizon urbain au néon",
+			"de": "Skyline einer Neonstadt",
+			"it": "Skyline di una città al neon",
+			"es": "Horizonte de una ciudad de neón",
+			"tr": "Neon Şehrin Silüeti"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/29003.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/29003.zip",
@@ -389,7 +517,11 @@
 		"title": {
 			"en": "Vibrant Cyberpunk Cityscape",
 			"zh": "绚丽 赛博朋克都市",
-			"fr": "Ville cyberpunk vibrante"
+			"fr": "Ville cyberpunk vibrante",
+			"de": "Lebendige Cyberpunk-Stadtlandschaft",
+			"it": "Vivace paesaggio urbano cyberpunk",
+			"es": "Vibrante paisaje urbano cyberpunk",
+			"tr": "Canlı Siberpunk Şehir Manzarası"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/29004.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/29004.zip",
@@ -401,7 +533,11 @@
 		"title": {
 			"en": "City at Night Cyberpunk 2077",
 			"zh": "赛博朋克 2077 城市之夜",
-			"fr": "Ville nocturne de Cyberpunk 2077"
+			"fr": "Ville nocturne de Cyberpunk 2077",
+			"de": "Stadt bei Nacht – Cyberpunk 2077",
+			"it": "Città di notte – Cyberpunk 2077",
+			"es": "Ciudad de noche – Cyberpunk 2077",
+			"tr": "Gece Şehri – Cyberpunk 2077"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/29005.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/29005.zip",
@@ -413,7 +549,11 @@
 		"title": {
 			"en": "Futuristic Purple Sunset",
 			"zh": "未来都市 紫色日落",
-			"fr": "Coucher de soleil violet futuriste"
+			"fr": "Coucher de soleil violet futuriste",
+			"de": "Futuristischer violetter Sonnenuntergang",
+			"it": "Tramonto viola futuristico",
+			"es": "Atardecer púrpura futurista",
+			"tr": "Fütüristik Mor Gün Batımı"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/29006.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/29006.zip",
@@ -425,7 +565,11 @@
 		"title": {
 			"en": "Cyberpunk Japan",
 			"zh": "赛博朋克 日本",
-			"fr": "Japon cyberpunk"
+			"fr": "Japon cyberpunk",
+			"de": "Cyberpunk-Japan",
+			"it": "Giappone cyberpunk",
+			"es": "Japón cyberpunk",
+			"tr": "Siberpunk Japonya"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/29007.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/29007.zip",
@@ -437,7 +581,11 @@
 		"title": {
 			"en": "Futuristic Neon City View",
 			"zh": "未来霓虹 都市风光",
-			"fr": "Vue urbaine futuriste au néon"
+			"fr": "Vue urbaine futuriste au néon",
+			"de": "Blick auf eine futuristische Neonstadt",
+			"it": "Vista di una città futuristica al neon",
+			"es": "Vista de una ciudad futurista de neón",
+			"tr": "Fütüristik Neon Şehir Manzarası"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/29008.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/29008.zip",
@@ -449,7 +597,11 @@
 		"title": {
 			"en": "Neon City at Night",
 			"zh": "霓虹都市 夜景",
-			"fr": "Ville au néon la nuit"
+			"fr": "Ville au néon la nuit",
+			"de": "Neonstadt bei Nacht",
+			"it": "Città al neon di notte",
+			"es": "Ciudad de neón de noche",
+			"tr": "Gece Neon Şehri"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/29009.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/29009.zip",
@@ -461,7 +613,11 @@
 		"title": {
 			"en": "Skyscrapers Nightscape",
 			"zh": "摩天大楼 夜景",
-			"fr": "Gratte-ciels en vue nocturne"
+			"fr": "Gratte-ciels en vue nocturne",
+			"de": "Nächtliche Wolkenkratzer",
+			"it": "Grattacieli di notte",
+			"es": "Rascacielos de noche",
+			"tr": "Gece Gökdelen Manzarası"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/55AB95FB-D590-4861-8DFA-E05C406FC184.heif",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/6.zip",
@@ -473,7 +629,11 @@
 		"title": {
 			"en": "Los Angeles City Night View",
 			"zh": "洛杉矶 城市夜景",
-			"fr": "Nightscape de Los Angeles"
+			"fr": "Nightscape de Los Angeles",
+			"de": "Nächtlicher Blick auf Los Angeles",
+			"it": "Vista notturna di Los Angeles",
+			"es": "Vista nocturna de Los Ángeles",
+			"tr": "Los Angeles Gece Manzarası"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/E944BD49-F31E-47B7-9527-A9EBB208517A.heif",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/8.zip",
@@ -485,7 +645,11 @@
 		"title": {
 			"en": "New York City Nightscape",
 			"zh": "纽约 城市夜景",
-			"fr": "Paysage nocturne de New York"
+			"fr": "Paysage nocturne de New York",
+			"de": "New York bei Nacht",
+			"it": "New York di notte",
+			"es": "Nueva York de noche",
+			"tr": "New York Gece Manzarası"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/8001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/8001.zip",
@@ -497,7 +661,11 @@
 		"title": {
 			"en": "Scenic City Skyline",
 			"zh": "城市 天际风光",
-			"fr": "Panorama urbain pittoresque"
+			"fr": "Panorama urbain pittoresque",
+			"de": "Malerische Stadtsilhouette",
+			"it": "Suggestivo skyline urbano",
+			"es": "Horizonte urbano pintoresco",
+			"tr": "Pitoresk Şehir Silüeti"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/8002.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/8002.zip",
@@ -509,7 +677,11 @@
 		"title": {
 			"en": "Arctic Blue River",
 			"zh": "冰原 蓝河",
-			"fr": "Rivière Bleue Arctique"
+			"fr": "Rivière Bleue Arctique",
+			"de": "Blauer Fluss in der Arktis",
+			"it": "Fiume blu artico",
+			"es": "Río azul del Ártico",
+			"tr": "Arktik’te Mavi Nehir"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/FJ0ej13YLmhm4xEUFF.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/30.zip",
@@ -521,7 +693,11 @@
 		"title": {
 			"en": "Snowy Mountain Cabin",
 			"zh": "雪山 木屋",
-			"fr": "Chalet de neige"
+			"fr": "Chalet de neige",
+			"de": "Hütte in verschneiten Bergen",
+			"it": "Baita tra montagne innevate",
+			"es": "Cabaña en las montañas nevadas",
+			"tr": "Karlı Dağ Kulübesi"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/C16FBBE5-95C2-493A-A64D-A9C67C313BC5.heif",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/9.zip",
@@ -533,7 +709,11 @@
 		"title": {
 			"en": "Snowy Mountain Pines",
 			"zh": "雪山 松岭",
-			"fr": "Pins des montagnes enneigées"
+			"fr": "Pins des montagnes enneigées",
+			"de": "Kiefern in verschneiten Bergen",
+			"it": "Pini tra montagne innevate",
+			"es": "Pinos en las montañas nevadas",
+			"tr": "Karlı Dağlardaki Çamlar"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/124958a55fc8404396f458194ad19b46.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/91.zip",
@@ -545,7 +725,11 @@
 		"title": {
 			"en": "Majestic Mountain Sunset",
 			"zh": "壮丽山间 日落",
-			"fr": "Majestueux coucher de soleil en montagne"
+			"fr": "Majestueux coucher de soleil en montagne",
+			"de": "Majestätischer Sonnenuntergang in den Bergen",
+			"it": "Maestoso tramonto tra le montagne",
+			"es": "Majestuoso atardecer en las montañas",
+			"tr": "Dağlarda Görkemli Gün Batımı"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/91001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/91001.zip",
@@ -557,7 +741,11 @@
 		"title": {
 			"en": "Mystical Snowy Valley",
 			"zh": "秘境 雪谷",
-			"fr": "Vallée enneigée mystique"
+			"fr": "Vallée enneigée mystique",
+			"de": "Mystisches verschneites Tal",
+			"it": "Valle innevata mistica",
+			"es": "Valle nevado místico",
+			"tr": "Mistik Karlı Vadi"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/91002.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/91002.zip",
@@ -569,7 +757,11 @@
 		"title": {
 			"en": "Alpine Lake in Summer",
 			"zh": "夏日山湖",
-			"fr": "Lac alpin en été"
+			"fr": "Lac alpin en été",
+			"de": "Alpensee im Sommer",
+			"it": "Lago alpino in estate",
+			"es": "Lago alpino en verano",
+			"tr": "Yazın Alp Gölü"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/91003.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/91003.zip",
@@ -581,7 +773,11 @@
 		"title": {
 			"en": "Cyberpunk gas station",
 			"zh": "赛博朋克 加油站",
-			"fr": "Station-service cyberpunk"
+			"fr": "Station-service cyberpunk",
+			"de": "Cyberpunk-Tankstelle",
+			"it": "Stazione di servizio cyberpunk",
+			"es": "Gasolinera cyberpunk",
+			"tr": "Siberpunk Benzin İstasyonu"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/37D01113-6D7C-473D-AD5F-4B25166B662D.heif",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/10.zip",
@@ -593,7 +789,11 @@
 		"title": {
 			"en": "Cozy Lo-Fi Treehouse",
 			"zh": "舒适 Lo-Fi 树屋",
-			"fr": "Cabane Lo-Fi Confortable"
+			"fr": "Cabane Lo-Fi Confortable",
+			"de": "Gemütliches Lo-Fi-Baumhaus",
+			"it": "Accogliente casa sull’albero lo-fi",
+			"es": "Acogedora casa del árbol lo-fi",
+			"tr": "Sıcacık Bir Lo-Fi Ağaç Ev"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/AuPGzI6UMaxOjpGN5pzLU.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/11.zip",
@@ -605,7 +805,11 @@
 		"title": {
 			"en": "Cozy Cabin Night",
 			"zh": "温馨木屋 夜色",
-			"fr": "Nuit douillette au chalet"
+			"fr": "Nuit douillette au chalet",
+			"de": "Gemütliche Hütte bei Nacht",
+			"it": "Baita accogliente di notte",
+			"es": "Cabaña acogedora de noche",
+			"tr": "Sıcacık Bir Kulübede Gece"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/11001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/11001.zip",
@@ -617,7 +821,11 @@
 		"title": {
 			"en": "Lo-Fi Home Garden Scene",
 			"zh": "Lo-Fi 庭院风光",
-			"fr": "Jardin de maison Lo-Fi"
+			"fr": "Jardin de maison Lo-Fi",
+			"de": "Lo-Fi-Szene im Hausgarten",
+			"it": "Scena di un giardino domestico lo-fi",
+			"es": "Escena de jardín doméstico lo-fi",
+			"tr": "Lo-Fi Ev Bahçesi Manzarası"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/11002.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/11002.zip",
@@ -629,7 +837,11 @@
 		"title": {
 			"en": "Rainy Forest Store",
 			"zh": "雨中森林 便利店",
-			"fr": "Magasin Rainy Forest"
+			"fr": "Magasin Rainy Forest",
+			"de": "Laden im verregneten Wald",
+			"it": "Negozio nella foresta sotto la pioggia",
+			"es": "Tienda en el bosque bajo la lluvia",
+			"tr": "Yağmurlu Ormandaki Dükkân"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/UEb8jCHYycoqdu0w0noZk.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/12.zip",
@@ -641,7 +853,11 @@
 		"title": {
 			"en": "Lantern Alley Neon City",
 			"zh": "深夜食堂 霓虹城",
-			"fr": "Izakaya Brume Ville Moderne"
+			"fr": "Izakaya Brume Ville Moderne",
+			"de": "Laternengasse in der Neonstadt",
+			"it": "Vicolo delle lanterne nella città al neon",
+			"es": "Callejón de faroles en la ciudad de neón",
+			"tr": "Neon Şehirde Fenerli Sokak"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/12001.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/12001.zip",
@@ -653,7 +869,11 @@
 		"title": {
 			"en": "Neon Coffee Shop",
 			"zh": "霓虹 咖啡店",
-			"fr": "Café au néon"
+			"fr": "Café au néon",
+			"de": "Neon-Café",
+			"it": "Caffetteria al neon",
+			"es": "Cafetería de neón",
+			"tr": "Neon Kafe"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/12003.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/12003.zip",
@@ -665,7 +885,11 @@
 		"title": {
 			"en": "Misty Forest Sunlight",
 			"zh": "晨雾森林 微光",
-			"fr": "Forêt brumeuse Lumière"
+			"fr": "Forêt brumeuse Lumière",
+			"de": "Sonnenlicht im nebligen Wald",
+			"it": "Luce del sole nella foresta nebbiosa",
+			"es": "Luz del sol en el bosque brumoso",
+			"tr": "Sisli Ormanda Güneş Işığı"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/12002.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/12002.zip",
@@ -677,7 +901,11 @@
 		"title": {
 			"en": "Misty Mountains Quiet Forest",
 			"zh": "雾漫青山 静谧森林",
-			"fr": "Montagnes brumeuses et forêt paisible"
+			"fr": "Montagnes brumeuses et forêt paisible",
+			"de": "Neblige Berge und stiller Wald",
+			"it": "Montagne nebbiose e foresta silenziosa",
+			"es": "Montañas brumosas y bosque tranquilo",
+			"tr": "Sisli Dağlar ve Sessiz Orman"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/12004.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/12004.zip",
@@ -689,7 +917,11 @@
 		"title": {
 			"en": "Nebula",
 			"zh": "Nebula",
-			"fr": "Nebula"
+			"fr": "Nebula",
+			"de": "Weltraumnebel",
+			"it": "Nebulosa",
+			"es": "Nebulosa",
+			"tr": "Bulutsu"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/8yADsYT99P2VGX4QrR2m2.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/13.zip",
@@ -701,7 +933,11 @@
 		"title": {
 			"en": "Mount Fuji",
 			"zh": "富士山",
-			"fr": "Mont Fuji"
+			"fr": "Mont Fuji",
+			"de": "Berg Fuji",
+			"it": "Monte Fuji",
+			"es": "Monte Fuji",
+			"tr": "Fuji Dağı"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/13001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/13001.zip",
@@ -713,7 +949,11 @@
 		"title": {
 			"en": "Time Lapse",
 			"zh": "延时 光影",
-			"fr": "Accéléré"
+			"fr": "Accéléré",
+			"de": "Zeitraffer",
+			"it": "Time-lapse",
+			"es": "Cámara rápida",
+			"tr": "Hızlandırılmış Çekim"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/13002.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/13002.zip",
@@ -725,7 +965,11 @@
 		"title": {
 			"en": "Tranquil Island Under Pink Moon",
 			"zh": "粉月之下 静谧小岛",
-			"fr": "Île paisible sous une lune rose"
+			"fr": "Île paisible sous une lune rose",
+			"de": "Friedliche Insel unter einem rosa Mond",
+			"it": "Isola tranquilla sotto una luna rosa",
+			"es": "Isla tranquila bajo una luna rosa",
+			"tr": "Pembe Ayın Altındaki Huzurlu Ada"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/13003.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/13003.zip",
@@ -737,7 +981,11 @@
 		"title": {
 			"en": "Aurora Borealis Over Trees",
 			"zh": "林梢之上 北极光",
-			"fr": "Aurore boréale au-dessus des arbres"
+			"fr": "Aurore boréale au-dessus des arbres",
+			"de": "Polarlichter über den Bäumen",
+			"it": "Aurora boreale sopra gli alberi",
+			"es": "Aurora boreal sobre los árboles",
+			"tr": "Ağaçların Üzerindeki Kuzey Işıkları"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/13004.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/13004.zip",
@@ -749,7 +997,11 @@
 		"title": {
 			"en": "Mystical Northern Lights",
 			"zh": "梦幻 北极光",
-			"fr": "Aurores boréales mystiques"
+			"fr": "Aurores boréales mystiques",
+			"de": "Mystische Nordlichter",
+			"it": "Mistiche luci del nord",
+			"es": "Místicas luces del norte",
+			"tr": "Mistik Kuzey Işıkları"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/13005.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/13005.zip",
@@ -761,7 +1013,11 @@
 		"title": {
 			"en": "Astronaut on a Starlit Path",
 			"zh": "宇航员 星河漫步",
-			"fr": "Astronaute sur un chemin étoilé"
+			"fr": "Astronaute sur un chemin étoilé",
+			"de": "Astronaut auf einem sternenbeschienenen Pfad",
+			"it": "Astronauta su un sentiero illuminato dalle stelle",
+			"es": "Astronauta en un sendero iluminado por las estrellas",
+			"tr": "Yıldızlarla Aydınlanan Patikada Astronot"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/13006.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/13006.zip",
@@ -773,7 +1029,11 @@
 		"title": {
 			"en": "Autumn Leaves",
 			"zh": "秋葉",
-			"fr": "Les Feuilles d'Automne"
+			"fr": "Les Feuilles d'Automne",
+			"de": "Herbstblätter",
+			"it": "Foglie autunnali",
+			"es": "Hojas de otoño",
+			"tr": "Sonbahar Yaprakları"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/id5jQPDOOZcAK0B3L63xo.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/14.zip",
@@ -785,7 +1045,11 @@
 		"title": {
 			"en": "Aesthetic Orange Autumn Forest",
 			"zh": "唯美 橙色秋林",
-			"fr": "Forêt automnale aux teintes orangées"
+			"fr": "Forêt automnale aux teintes orangées",
+			"de": "Stimmungsvoller orangefarbener Herbstwald",
+			"it": "Suggestiva foresta autunnale arancione",
+			"es": "Hermoso bosque otoñal de tonos anaranjados",
+			"tr": "Estetik Turuncu Sonbahar Ormanı"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/14001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/14001.zip",
@@ -797,7 +1061,11 @@
 		"title": {
 			"en": "Moonlit Crimson Maple",
 			"zh": "月下红枫",
-			"fr": "Érable pourpre au clair de lune"
+			"fr": "Érable pourpre au clair de lune",
+			"de": "Purpurroter Ahorn im Mondlicht",
+			"it": "Acero cremisi al chiaro di luna",
+			"es": "Arce carmesí a la luz de la luna",
+			"tr": "Ay Işığında Kızıl Akçaağaç"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/14002.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/14002.zip",
@@ -809,7 +1077,11 @@
 		"title": {
 			"en": "Super Mario Pixel",
 			"zh": "超级马里奥 像素风",
-			"fr": "Super Mario Pixel"
+			"fr": "Super Mario Pixel",
+			"de": "Super Mario in Pixelkunst",
+			"it": "Super Mario in pixel art",
+			"es": "Super Mario en pixel art",
+			"tr": "Piksel Sanatıyla Super Mario"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/fgGhFCxqa1gisHKXmaiPt.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/15.zip",
@@ -821,7 +1093,11 @@
 		"title": {
 			"en": "Minecraft Winter Night",
 			"zh": "我的世界 冬日夜晚",
-			"fr": "Nuit d’hiver dans Minecraft"
+			"fr": "Nuit d’hiver dans Minecraft",
+			"de": "Winternacht in Minecraft",
+			"it": "Notte d’inverno in Minecraft",
+			"es": "Noche de invierno en Minecraft",
+			"tr": "Minecraft’ta Kış Gecesi"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/15001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/15001.zip",
@@ -833,7 +1109,11 @@
 		"title": {
 			"en": "Rome Sunken Loop",
 			"zh": "罗马沉没之环",
-			"fr": "Boucle Engloutie de Rome"
+			"fr": "Boucle Engloutie de Rome",
+			"de": "Versunkenes Rom – Endlosschleife",
+			"it": "Roma sommersa – animazione in loop",
+			"es": "Roma sumergida – animación en bucle",
+			"tr": "Sular Altındaki Roma – Döngü Animasyonu"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/MCjB5W8GGyp28XxNdAsTz.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/16.zip",
@@ -845,7 +1125,11 @@
 		"title": {
 			"en": "Snowfall in Pine",
 			"zh": "松林飘雪",
-			"fr": "Neige sur les pins"
+			"fr": "Neige sur les pins",
+			"de": "Schneefall im Kiefernwald",
+			"it": "Nevicata nella pineta",
+			"es": "Nevada en el pinar",
+			"tr": "Çam Ormanında Kar Yağışı"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/VoQwnoc9Yd7d6z0Q7PBf3.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/17.zip",
@@ -857,7 +1141,11 @@
 		"title": {
 			"en": "Cozy Rainy Night",
 			"zh": "温馨的雨夜",
-			"fr": "Douce nuit de pluie"
+			"fr": "Douce nuit de pluie",
+			"de": "Gemütliche Regennacht",
+			"it": "Accogliente notte di pioggia",
+			"es": "Acogedora noche de lluvia",
+			"tr": "Sıcacık Bir Yağmur Gecesi"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/xkppTK29GgW4jfwbfMEa8.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/18.zip",
@@ -869,7 +1157,11 @@
 		"title": {
 			"en": "Cat Watching Sunset",
 			"zh": "猫咪 看日落",
-			"fr": "Chat contemplant le coucher du soleil"
+			"fr": "Chat contemplant le coucher du soleil",
+			"de": "Katze beim Betrachten des Sonnenuntergangs",
+			"it": "Gatto che guarda il tramonto",
+			"es": "Gato contemplando el atardecer",
+			"tr": "Gün Batımını İzleyen Kedi"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/18001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/18001.zip",
@@ -881,7 +1173,11 @@
 		"title": {
 			"en": "Slow Days Wallsflow",
 			"zh": "悠闲时光 Wallsflow",
-			"fr": "Jours paisibles Wallsflow"
+			"fr": "Jours paisibles Wallsflow",
+			"de": "Geruhsame Tage – Wallsflow",
+			"it": "Giornate tranquille – Wallsflow",
+			"es": "Días tranquilos – Wallsflow",
+			"tr": "Ağır Akan Günler – Wallsflow"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/18002.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/18002.zip",
@@ -893,7 +1189,11 @@
 		"title": {
 			"en": "Cat Waiting At Sunset Bus Stop Lofi",
 			"zh": "猫咪候车 日落 Lo-Fi",
-			"fr": "Chat attendant à l’arrêt de bus au couchant Lo-Fi"
+			"fr": "Chat attendant à l’arrêt de bus au couchant Lo-Fi",
+			"de": "Katze wartet an der Bushaltestelle bei Sonnenuntergang – Lo-Fi",
+			"it": "Gatto in attesa alla fermata dell’autobus al tramonto – lo-fi",
+			"es": "Gato esperando en la parada de autobús al atardecer – lo-fi",
+			"tr": "Gün Batımında Otobüs Durağında Bekleyen Kedi – Lo-Fi"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/18003.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/18003.zip",
@@ -905,7 +1205,11 @@
 		"title": {
 			"en": "Cat",
 			"zh": "猫",
-			"fr": "Chat"
+			"fr": "Chat",
+			"de": "Katze",
+			"it": "Gatto",
+			"es": "Gato",
+			"tr": "Kedi"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/gm5BaDT1kghfYLmhm4xEU.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/19.zip",
@@ -917,7 +1221,11 @@
 		"title": {
 			"en": "Adorable Black Cat",
 			"zh": "可爱 小黑猫",
-			"fr": "Adorable chat noir"
+			"fr": "Adorable chat noir",
+			"de": "Niedliche schwarze Katze",
+			"it": "Adorabile gatto nero",
+			"es": "Adorable gato negro",
+			"tr": "Sevimli Siyah Kedi"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/19001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/19001.zip",
@@ -929,7 +1237,11 @@
 		"title": {
 			"en": "Little Bunny in a Golden Meadow",
 			"zh": "花田里的小白兔",
-			"fr": "Petit lapin dans une prairie dorée"
+			"fr": "Petit lapin dans une prairie dorée",
+			"de": "Kleines Kaninchen auf einer goldenen Wiese",
+			"it": "Coniglietto in un prato dorato",
+			"es": "Conejito en un prado dorado",
+			"tr": "Altın Renkli Çayırda Küçük Tavşan"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/19002.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/19002.zip",
@@ -941,7 +1253,11 @@
 		"title": {
 			"en": "Red Eyes Anime Girl",
 			"zh": "赤瞳动漫少女",
-			"fr": "Fille d'anime aux yeux rouges"
+			"fr": "Fille d'anime aux yeux rouges",
+			"de": "Anime-Mädchen mit roten Augen",
+			"it": "Ragazza anime dagli occhi rossi",
+			"es": "Chica de anime de ojos rojos",
+			"tr": "Kırmızı Gözlü Anime Kızı"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/j7mrl6UCS3CSLISkZ76IL.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/20.zip",
@@ -953,7 +1269,11 @@
 		"title": {
 			"en": "Miles Morales in Action",
 			"zh": "迈尔斯·莫拉莱斯 动感出击",
-			"fr": "Miles Morales en action"
+			"fr": "Miles Morales en action",
+			"de": "Miles Morales in Aktion",
+			"it": "Miles Morales in azione",
+			"es": "Miles Morales en acción",
+			"tr": "Miles Morales İş Başında"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/20001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/20001.zip",
@@ -965,7 +1285,11 @@
 		"title": {
 			"en": "Pikachu with Flaming Sword",
 			"zh": "皮卡丘 与烈焰之剑",
-			"fr": "Pikachu à l’épée flamboyante"
+			"fr": "Pikachu à l’épée flamboyante",
+			"de": "Pikachu mit flammendem Schwert",
+			"it": "Pikachu con una spada fiammeggiante",
+			"es": "Pikachu con una espada llameante",
+			"tr": "Alevli Kılıçlı Pikachu"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/20002.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/20002.zip",
@@ -977,7 +1301,11 @@
 		"title": {
 			"en": "Rei Ayanami in Blue",
 			"zh": "绫波丽 蓝色幻境",
-			"fr": "Rei Ayanami en bleu"
+			"fr": "Rei Ayanami en bleu",
+			"de": "Rei Ayanami in Blau",
+			"it": "Rei Ayanami in blu",
+			"es": "Rei Ayanami en azul",
+			"tr": "Maviler İçindeki Rei Ayanami"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/20003.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/20003.zip",
@@ -989,7 +1317,11 @@
 		"title": {
 			"en": "Swordsman Beneath Moonlit Blossoms",
 			"zh": "月下花影 剑客",
-			"fr": "Épéiste sous les fleurs au clair de lune"
+			"fr": "Épéiste sous les fleurs au clair de lune",
+			"de": "Schwertkämpfer unter mondbeschienenen Blüten",
+			"it": "Spadaccino sotto i fiori al chiaro di luna",
+			"es": "Espadachín bajo las flores a la luz de la luna",
+			"tr": "Ay Işığındaki Çiçeklerin Altında Kılıç Ustası"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/20004.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/20004.zip",
@@ -1001,7 +1333,11 @@
 		"title": {
 			"en": "Awakening of the Shadow Monarch",
 			"zh": "暗影君王 觉醒",
-			"fr": "Éveil du monarque des ombres"
+			"fr": "Éveil du monarque des ombres",
+			"de": "Erwachen des Schattenmonarchen",
+			"it": "Risveglio del Monarca delle Ombre",
+			"es": "Despertar del Monarca de las Sombras",
+			"tr": "Gölge Hükümdarının Uyanışı"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/20005.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/20005.zip",
@@ -1013,7 +1349,11 @@
 		"title": {
 			"en": "Legion of the Shadow Realm",
 			"zh": "暗影军团",
-			"fr": "Légion du royaume des ombres"
+			"fr": "Légion du royaume des ombres",
+			"de": "Legion des Schattenreichs",
+			"it": "Legione del Regno delle Ombre",
+			"es": "Legión del Reino de las Sombras",
+			"tr": "Gölgeler Diyarı Lejyonu"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/20006.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/20006.zip",
@@ -1025,7 +1365,11 @@
 		"title": {
 			"en": "Water Train Station",
 			"zh": "水上火车站",
-			"fr": "Gare d'Eau"
+			"fr": "Gare d'Eau",
+			"de": "Bahnhof auf dem Wasser",
+			"it": "Stazione ferroviaria sull’acqua",
+			"es": "Estación de tren sobre el agua",
+			"tr": "Su Üzerindeki Tren İstasyonu"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/jweE3FQCX5obSIxnmr4vB.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/21.zip",
@@ -1037,7 +1381,11 @@
 		"title": {
 			"en": "Golden Dusk over Dotonbori Canal Osaka",
 			"zh": "大阪道顿堀运河 金色黄昏",
-			"fr": "Crépuscule doré sur le canal de Dotonbori Osaka"
+			"fr": "Crépuscule doré sur le canal de Dotonbori Osaka",
+			"de": "Goldene Abenddämmerung über dem Dotonbori-Kanal in Osaka",
+			"it": "Crepuscolo dorato sul canale Dotonbori a Osaka",
+			"es": "Crepúsculo dorado sobre el canal Dotonbori en Osaka",
+			"tr": "Osaka’daki Dotonbori Kanalı Üzerinde Altın Alacakaranlık"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/k9mP2xR7vL4qT8nW3yZ5a.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/21001.zip",
@@ -1049,7 +1397,11 @@
 		"title": {
 			"en": "Satoru Gojo - Blue Flames",
 			"zh": "五条悟 - 青蓝火焰",
-			"fr": "Satoru Gojo - Flammes Bleues"
+			"fr": "Satoru Gojo - Flammes Bleues",
+			"de": "Satoru Gojo – blaue Flammen",
+			"it": "Satoru Gojo – fiamme blu",
+			"es": "Satoru Gojo – llamas azules",
+			"tr": "Satoru Gojo – Mavi Alevler"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/oorF6Jci35qSLdbnWGFgc.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/22.zip",
@@ -1061,7 +1413,11 @@
 		"title": {
 			"en": "Luffy Poster",
 			"zh": "路飞 悬赏海报",
-			"fr": "Affiche de Luffy"
+			"fr": "Affiche de Luffy",
+			"de": "Ruffy-Poster",
+			"it": "Poster di Rufy",
+			"es": "Póster de Luffy",
+			"tr": "Luffy Posteri"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/22001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/22001.zip",
@@ -1073,7 +1429,11 @@
 		"title": {
 			"en": "Luffy’s Lightning Strike",
 			"zh": "路飞 雷霆一击",
-			"fr": "Frappe foudroyante de Luffy"
+			"fr": "Frappe foudroyante de Luffy",
+			"de": "Ruffys Blitzschlag",
+			"it": "Il fulmine di Rufy",
+			"es": "El rayo de Luffy",
+			"tr": "Luffy’nin Yıldırım Darbesi"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/22002.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/22002.zip",
@@ -1085,7 +1445,11 @@
 		"title": {
 			"en": "Retro Gaming Room",
 			"zh": "怀旧游戏房",
-			"fr": "Salle de jeux rétro"
+			"fr": "Salle de jeux rétro",
+			"de": "Retro-Gaming-Zimmer",
+			"it": "Stanza dei videogiochi retrò",
+			"es": "Sala de videojuegos retro",
+			"tr": "Retro Oyun Odası"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/BA7avib3h4wNHRKFFgXWt.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/23.zip",
@@ -1097,7 +1461,11 @@
 		"title": {
 			"en": "Office",
 			"zh": "办公室",
-			"fr": "Bureau"
+			"fr": "Bureau",
+			"de": "Büro",
+			"it": "Ufficio",
+			"es": "Oficina",
+			"tr": "Ofis"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/23001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/23001.zip",
@@ -1109,7 +1477,11 @@
 		"title": {
 			"en": "Snowy Night Forest Trail",
 			"zh": "雪夜林踪",
-			"fr": "Traces dans la nuit enneigée"
+			"fr": "Traces dans la nuit enneigée",
+			"de": "Waldpfad in einer verschneiten Nacht",
+			"it": "Sentiero nel bosco in una notte nevosa",
+			"es": "Sendero del bosque en una noche nevada",
+			"tr": "Karlı Gecede Orman Patikası"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/jkoavib3h4wNHRKFFgXWt.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/24.zip",
@@ -1121,7 +1493,11 @@
 		"title": {
 			"en": "Animated Lotus",
 			"zh": "动态莲花",
-			"fr": "Lotus animé"
+			"fr": "Lotus animé",
+			"de": "Animierte Lotusblüte",
+			"it": "Fiore di loto animato",
+			"es": "Flor de loto animada",
+			"tr": "Animasyonlu Lotus Çiçeği"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/NZfPZA0sDAfzBev8rfbKs.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/26.zip",
@@ -1133,7 +1509,11 @@
 		"title": {
 			"en": "Sunlit Blue Hydrangeas",
 			"zh": "阳光下的 蓝色绣球",
-			"fr": "Hortensias bleus au soleil"
+			"fr": "Hortensias bleus au soleil",
+			"de": "Blaue Hortensien im Sonnenlicht",
+			"it": "Ortensie blu al sole",
+			"es": "Hortensias azules al sol",
+			"tr": "Güneş Işığında Mavi Ortancalar"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/26001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/26001.zip",
@@ -1145,7 +1525,11 @@
 		"title": {
 			"en": "Blooming Cherry Blossoms",
 			"zh": "盛放 樱花",
-			"fr": "Cerisiers en pleine floraison"
+			"fr": "Cerisiers en pleine floraison",
+			"de": "Erblühende Kirschblüten",
+			"it": "Fiori di ciliegio in piena fioritura",
+			"es": "Flores de cerezo en plena floración",
+			"tr": "Açan Kiraz Çiçekleri"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/26002.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/26002.zip",
@@ -1157,7 +1541,11 @@
 		"title": {
 			"en": "Plum Blossoms by Ancient Eaves",
 			"zh": "古檐疏影 梅花初绽",
-			"fr": "Fleurs de prunier sous les toits anciens"
+			"fr": "Fleurs de prunier sous les toits anciens",
+			"de": "Pflaumenblüten an alten Dachtraufen",
+			"it": "Fiori di pruno accanto ad antiche gronde",
+			"es": "Flores de ciruelo junto a aleros antiguos",
+			"tr": "Kadim Saçakların Yanında Erik Çiçekleri"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/26003.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/26003.zip",
@@ -1169,7 +1557,11 @@
 		"title": {
 			"en": "Pink Blossom Tree Under Blue Skies",
 			"zh": "晴空花树 粉色春光",
-			"fr": "Arbre en fleurs roses sous un ciel bleu"
+			"fr": "Arbre en fleurs roses sous un ciel bleu",
+			"de": "Rosa blühender Baum unter blauem Himmel",
+			"it": "Albero dai fiori rosa sotto il cielo azzurro",
+			"es": "Árbol de flores rosas bajo el cielo azul",
+			"tr": "Mavi Gökyüzünün Altında Pembe Çiçekli Ağaç"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/26004.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/26004.zip",
@@ -1181,7 +1573,11 @@
 		"title": {
 			"en": "Summer Watermelon Garden",
 			"zh": "夏日瓜田 清甜时光",
-			"fr": "Pastèques au jardin en été"
+			"fr": "Pastèques au jardin en été",
+			"de": "Sommerlicher Wassermelonengarten",
+			"it": "Giardino estivo di angurie",
+			"es": "Jardín de sandías en verano",
+			"tr": "Yaz Mevsiminde Karpuz Bahçesi"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/26005.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/26005.zip",
@@ -1193,7 +1589,11 @@
 		"title": {
 			"en": "White Blossoms Against Blue Skies",
 			"zh": "晴空白花",
-			"fr": "Fleurs blanches sur ciel bleu"
+			"fr": "Fleurs blanches sur ciel bleu",
+			"de": "Weiße Blüten vor blauem Himmel",
+			"it": "Fiori bianchi sullo sfondo del cielo azzurro",
+			"es": "Flores blancas contra el cielo azul",
+			"tr": "Mavi Gökyüzü Önünde Beyaz Çiçekler"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/26006.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/26006.zip",
@@ -1205,7 +1605,11 @@
 		"title": {
 			"en": "Sunlit Mist",
 			"zh": "晨雾流光",
-			"fr": "Brume ensoleillée"
+			"fr": "Brume ensoleillée",
+			"de": "Sonnenbeschienener Nebel",
+			"it": "Nebbia illuminata dal sole",
+			"es": "Niebla iluminada por el sol",
+			"tr": "Güneş Işığıyla Aydınlanan Sis"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/6ed6bd22-f89a-4ddd-bfdb-b5676f92a5b1.jpg",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/28.zip",
@@ -1217,7 +1621,11 @@
 		"title": {
 			"en": "Tranquil River Landscape",
 			"zh": "宁静 河畔风光",
-			"fr": "Paysage fluvial paisible"
+			"fr": "Paysage fluvial paisible",
+			"de": "Ruhige Flusslandschaft",
+			"it": "Tranquillo paesaggio fluviale",
+			"es": "Paisaje fluvial tranquilo",
+			"tr": "Huzurlu Nehir Manzarası"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/28001.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/28001.zip",
@@ -1229,7 +1637,11 @@
 		"title": {
 			"en": "Alangaller",
 			"zh": "四叶草 彩虹晴空",
-			"fr": "Trèfles et arc-en-ciel"
+			"fr": "Trèfles et arc-en-ciel",
+			"de": "Alangaller",
+			"it": "Alangaller",
+			"es": "Alangaller",
+			"tr": "Alangaller"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/28002.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/28002.zip",
@@ -1241,7 +1653,11 @@
 		"title": {
 			"en": "Moonlit Sakura River",
 			"zh": "月映樱花 溪流",
-			"fr": "Rivière aux cerisiers sous la lune"
+			"fr": "Rivière aux cerisiers sous la lune",
+			"de": "Kirschblütenfluss im Mondlicht",
+			"it": "Fiume dei ciliegi in fiore al chiaro di luna",
+			"es": "Río de cerezos en flor a la luz de la luna",
+			"tr": "Ay Işığında Kiraz Çiçekli Nehir"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/28003.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/28003.zip",
@@ -1253,7 +1669,11 @@
 		"title": {
 			"en": "Serene Sakura River",
 			"zh": "静谧樱花 河流",
-			"fr": "Rivière paisible aux cerisiers en fleurs"
+			"fr": "Rivière paisible aux cerisiers en fleurs",
+			"de": "Friedlicher Kirschblütenfluss",
+			"it": "Sereno fiume dei ciliegi in fiore",
+			"es": "Sereno río de cerezos en flor",
+			"tr": "Huzurlu Kiraz Çiçekli Nehir"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/28004.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/28004.zip",
@@ -1265,7 +1685,11 @@
 		"title": {
 			"en": "Summer Breeze Over Green Meadows",
 			"zh": "蓝天草原 清风夏日",
-			"fr": "Brise estivale sur les prairies verdoyantes"
+			"fr": "Brise estivale sur les prairies verdoyantes",
+			"de": "Sommerbrise über grünen Wiesen",
+			"it": "Brezza estiva sui prati verdi",
+			"es": "Brisa de verano sobre prados verdes",
+			"tr": "Yeşil Çayırların Üzerinde Yaz Esintisi"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/28005.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/28005.zip",
@@ -1277,7 +1701,11 @@
 		"title": {
 			"en": "Summer Wind Chimes Beneath Green Leaves",
 			"zh": "绿荫风铃 夏日轻响",
-			"fr": "Carillons estivaux sous les feuilles vertes"
+			"fr": "Carillons estivaux sous les feuilles vertes",
+			"de": "Sommerliche Windspiele unter grünen Blättern",
+			"it": "Campanelli a vento estivi sotto le foglie verdi",
+			"es": "Campanillas de viento estivales bajo las hojas verdes",
+			"tr": "Yeşil Yaprakların Altında Yaz Rüzgâr Çanları"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/28006.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/28006.zip",
@@ -1289,7 +1717,11 @@
 		"title": {
 			"en": "Celestial Blue Blossom Tree",
 			"zh": "星夜蓝花树",
-			"fr": "Arbre aux fleurs bleues sous les étoiles"
+			"fr": "Arbre aux fleurs bleues sous les étoiles",
+			"de": "Himmlischer Baum mit blauen Blüten",
+			"it": "Albero celestiale dai fiori blu",
+			"es": "Árbol celestial de flores azules",
+			"tr": "Mavi Çiçekli Göksel Ağaç"
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/28007.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/28007.zip",
