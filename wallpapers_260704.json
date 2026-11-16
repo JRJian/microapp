@@ -321,6 +321,22 @@
 		"audio_enabled": false
 	},
 	{
+		"id": 25006,
+		"title": {
+			"en": "Cartoon Anime Wallpaper",
+			"zh": "卡通动漫壁纸",
+			"fr": "Fond d’écran de style anime",
+			"de": "Hintergrundbild im Anime-Stil",
+			"it": "Sfondo in stile anime",
+			"es": "Fondo de pantalla de estilo anime",
+			"tr": "Anime Tarzı Duvar Kâğıdı"
+		},
+		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/25006.webp",
+		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/25006.zip",
+		"requires_subscription": true,
+		"audio_enabled": false
+	},
+	{
 		"id": 3,
 		"title": {
 			"en": "Cartoon Bedroom",
@@ -397,6 +413,22 @@
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/4004.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/4004.zip",
+		"requires_subscription": true,
+		"audio_enabled": false
+	},
+	{
+		"id": 4005,
+		"title": {
+			"en": "Emerald Waves Over a Rocky Coastline",
+			"zh": "岩岸碧浪",
+			"fr": "Vagues émeraude sur une côte rocheuse",
+			"de": "Smaragdgrüne Wellen an einer Felsenküste",
+			"it": "Onde color smeraldo su una costa rocciosa",
+			"es": "Olas esmeralda en una costa rocosa",
+			"tr": "Kayalık Kıyıda Zümrüt Dalgalar"
+		},
+		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/4005.webp",
+		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/4005.zip",
 		"requires_subscription": true,
 		"audio_enabled": false
 	},
@@ -769,6 +801,22 @@
 		"audio_enabled": false
 	},
 	{
+		"id": 91004,
+		"title": {
+			"en": "Snowy Hogwarts Landscape",
+			"zh": "霍格沃茨 雪景",
+			"fr": "Paysage enneigé de Poudlard",
+			"de": "Verschneite Landschaft von Hogwarts",
+			"it": "Paesaggio innevato di Hogwarts",
+			"es": "Paisaje nevado de Hogwarts",
+			"tr": "Hogwarts’ın Karlı Manzarası"
+		},
+		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/91004.webp",
+		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/91004.zip",
+		"requires_subscription": true,
+		"audio_enabled": false
+	},
+	{
 		"id": 10,
 		"title": {
 			"en": "Cyberpunk gas station",
@@ -913,6 +961,22 @@
 		"audio_enabled": false
 	},
 	{
+		"id": 12005,
+		"title": {
+			"en": "Misty Mountain Landscape",
+			"zh": "雾中山峦",
+			"fr": "Paysage de montagnes brumeuses",
+			"de": "Neblige Berglandschaft",
+			"it": "Paesaggio montano nella nebbia",
+			"es": "Paisaje de montañas brumosas",
+			"tr": "Sisli Dağ Manzarası"
+		},
+		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/12005.webp",
+		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/12005.zip",
+		"requires_subscription": true,
+		"audio_enabled": false
+	},
+	{
 		"id": 13,
 		"title": {
 			"en": "Nebula",
@@ -1021,6 +1085,22 @@
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/13006.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/13006.zip",
+		"requires_subscription": true,
+		"audio_enabled": false
+	},
+	{
+		"id": 13007,
+		"title": {
+			"en": "Galaxy",
+			"zh": "星河",
+			"fr": "Galaxie",
+			"de": "Galaxie",
+			"it": "Galassia",
+			"es": "Galaxia",
+			"tr": "Galaksi"
+		},
+		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/13007.webp",
+		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/13007.zip",
 		"requires_subscription": true,
 		"audio_enabled": false
 	},
@@ -1361,6 +1441,22 @@
 		"audio_enabled": false
 	},
 	{
+		"id": 20007,
+		"title": {
+			"en": "Clone Trooper Helmet in Snow",
+			"zh": "雪中克隆士兵头盔",
+			"fr": "Casque de soldat clone dans la neige",
+			"de": "Klonkriegerhelm im Schnee",
+			"it": "Elmo di un soldato clone nella neve",
+			"es": "Casco de soldado clon en la nieve",
+			"tr": "Kardaki Klon Asker Miğferi"
+		},
+		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/20007.webp",
+		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/20007.zip",
+		"requires_subscription": true,
+		"audio_enabled": false
+	},
+	{
 		"id": 21,
 		"title": {
 			"en": "Water Train Station",
@@ -1373,6 +1469,22 @@
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/jweE3FQCX5obSIxnmr4vB.png",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/21.zip",
+		"requires_subscription": true,
+		"audio_enabled": false
+	},
+	{
+		"id": 21002,
+		"title": {
+			"en": "Cherry Blossom Train Station",
+			"zh": "樱花车站",
+			"fr": "Gare aux cerisiers en fleurs",
+			"de": "Bahnhof unter Kirschblüten",
+			"it": "Stazione tra i ciliegi in fiore",
+			"es": "Estación entre cerezos en flor",
+			"tr": "Kiraz Çiçekleri Arasında Tren İstasyonu"
+		},
+		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/21002.webp",
+		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/21002.zip",
 		"requires_subscription": true,
 		"audio_enabled": false
 	},
@@ -1725,6 +1837,22 @@
 		},
 		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/28007.webp",
 		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/28007.zip",
+		"requires_subscription": true,
+		"audio_enabled": false
+	},
+	{
+		"id": 28008,
+		"title": {
+			"en": "Majestic Tree in Sunlight",
+			"zh": "阳光下的参天大树",
+			"fr": "Arbre majestueux au soleil",
+			"de": "Majestätischer Baum im Sonnenlicht",
+			"it": "Albero maestoso al sole",
+			"es": "Árbol majestuoso bajo el sol",
+			"tr": "Güneş Işığında Görkemli Ağaç"
+		},
+		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/28008.webp",
+		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/28008.zip",
 		"requires_subscription": true,
 		"audio_enabled": false
 	}]
