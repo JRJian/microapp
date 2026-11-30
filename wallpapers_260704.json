@@ -1377,6 +1377,22 @@
 		"audio_enabled": false
 	},
 	{
+		"id": 20008,
+		"title": {
+			"en": "Shin-chan’s Floating Siesta",
+			"zh": "蜡笔小新·泳池午睡",
+			"fr": "La sieste de Shin-chan à la piscine",
+			"de": "Shin-chans Mittagsschlaf im Pool",
+			"it": "Il pisolino di Shin-chan in piscina",
+			"es": "La siesta de Shin-chan en la piscina",
+			"tr": "Shin-chan’ın Havuzda Öğle Uykusu"
+		},
+		"preview_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/images/20008.jpg",
+		"download_url": "https://pub-16d2ddddca394d64a4b578f772102cc0.r2.dev/assets/20008.zip",
+		"requires_subscription": true,
+		"audio_enabled": false
+	},
+	{
 		"id": 20003,
 		"title": {
 			"en": "Rei Ayanami in Blue",
