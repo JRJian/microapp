@@ -410,85 +410,85 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schau dir ein kurzes Video an und erhalte 2 Stunden Vibe Music Premium kostenlos!"
+            "value" : "Schau dir ein kurzes Video an und erhalte 2 Stunden MusiPod Premium kostenlos!"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Watch a short video\r\nto get 2 hours of\r\nVibe Music Premium for free!"
+            "value" : "Watch a short video\r\nto get 2 hours of\r\nMusiPod Premium for free!"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mira un video corto y obtén 2 horas de Vibe Music Premium gratis."
+            "value" : "Mira un video corto y obtén 2 horas de MusiPod Premium gratis."
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mira un video corto y recibe 2 horas de Vibe Music Premium ¡totalmente gratis!"
+            "value" : "Mira un video corto y recibe 2 horas de MusiPod Premium ¡totalmente gratis!"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Regardez une courte vidéo pour obtenir 2 heures de Vibe Music Premium gratuitement !"
+            "value" : "Regardez une courte vidéo pour obtenir 2 heures de MusiPod Premium gratuitement !"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "एक छोटा वीडियो देखें और 2 घंटे का Vibe Music Premium मुफ़्त पाएं!"
+            "value" : "एक छोटा वीडियो देखें और 2 घंटे का MusiPod Premium मुफ़्त पाएं!"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "短い動画を視聴して、Vibe Music Premium を2時間無料でお楽しみください！"
+            "value" : "短い動画を視聴して、MusiPod Premium を2時間無料でお楽しみください！"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "짧은 영상을 시청하고 Vibe Music Premium 2시간 무료 이용하세요!"
+            "value" : "짧은 영상을 시청하고 MusiPod Premium 2시간 무료 이용하세요!"
           }
         },
         "ms" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tonton video pendek untuk dapatkan 2 jam Vibe Music Premium secara percuma!"
+            "value" : "Tonton video pendek untuk dapatkan 2 jam MusiPod Premium secara percuma!"
           }
         },
         "pt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Veja um vídeo curto e receba 2 horas de Vibe Music Premium grátis!"
+            "value" : "Veja um vídeo curto e receba 2 horas de MusiPod Premium grátis!"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Assista a um vídeo curto e ganhe 2 horas de Vibe Music Premium grátis!"
+            "value" : "Assista a um vídeo curto e ganhe 2 horas de MusiPod Premium grátis!"
           }
         },
         "pt-PT" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Veja um vídeo curto e receba 2 horas de Vibe Music Premium grátis!"
+            "value" : "Veja um vídeo curto e receba 2 horas de MusiPod Premium grátis!"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "观看短视频\n即可免费获得2h\nVibe Music Premium!"
+            "value" : "观看短视频\n即可免费获得2h\nMusiPod Premium!"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "觀看短片，即可免費獲得 2 小時 Vibe Music Premium！"
+            "value" : "觀看短片，即可免費獲得 2 小時 MusiPod Premium！"
           }
         }
       }
@@ -936,13 +936,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "免费领取 Vibe Music 会员！"
+            "value" : "免费领取 MusiPod 会员！"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "免費獲取Vibe Music Premium！"
+            "value" : "免費獲取MusiPod Premium！"
           }
         }
       }
